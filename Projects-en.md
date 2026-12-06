@@ -99,6 +99,31 @@ Three design constraints:
 3. **Audio tracks are metadata only**: name, length, peaks, path. No embedded audio, or a few hundred KB becomes
    tens of MB and can't be diffed.
 
+## 7. Opening straight from a file manager (0.30.0)
+
+You don't have to go through the in-app picker:
+
+- **Tap the file in a file manager** → "open with" → VOICEVOX Mobile;
+- **Tap it in the download-complete notification** → same;
+- Open a project received in a chat app → "open with" → this app.
+
+It always lands on the right screen: talk projects on the talk screen, singing ones (`.ustx` / `.ust` /
+`.vvmproj` included) on the sing screen. The decision reads the **content**, not the extension — renaming
+`song.ustx` to `song.vvproj` still routes correctly (content wins; the extension is only the fallback when the
+content can't be read).
+
+Nothing is "imported into the app": the file stays where it is on your storage. Close the app and it's gone from
+the screen — open it again from "Open file…" or from here. To keep it, save a `.vvmproj` from the sing screen.
+
+**Don't see this app in the list?** Three cases:
+
+1. That file manager only sends `ACTION_SEND` (share) and not `ACTION_VIEW` — this app registers no share entry
+   (it would then show up in every share sheet), so open the file from the system Files/Downloads app instead;
+2. The file has no extension (some downloaders strip it);
+3. The extension was changed (e.g. `.vvproj.txt`) and the suffix no longer matches.
+
+In all three the in-app "Open file… (auto-detect)" still works — that path ignores extensions.
+
 ## 6. Moving between devices
 
 - Audio tracks point at **local cache files**. On another phone those don't exist, so the track is skipped with
