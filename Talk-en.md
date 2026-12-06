@@ -33,7 +33,7 @@ just edit that card's text and resend.
 |---|---|---|
 | Replay | Tap the card | Plays from cache, no re-synthesis |
 | Edit text | Tap the text area | Resend; only that card is recomputed |
-| Per-mora editing | Long-press the card | Opens the mora editor: pitch, length, per-syllable detail |
+| Per-mora editing | Long-press the card | Opens the per-mora editor: pitch, length, per-syllable detail |
 | Batch edit | Menu "Batch edit" | Multi-select cards: shift pitch, scale duration, swap voicebank, clear edits |
 | Clear | Menu "Clear conversation" | Removes everything |
 
@@ -43,9 +43,9 @@ marked and synthesised as a whole sentence instead of from cache — slower the 
 **Batch edit** is for "the whole take is too fast": select all → duration ×1.2 → apply. It stacks, and
 "Clear edits" undoes the stack.
 
-## 5. Continuous play and auto-follow
+## 5. Play all messages and auto-follow
 
-- **Continuous play**: from the first card to the last without stopping.
+- **Play all messages**: from the first card to the last without stopping (menu item of the same name).
 - **Auto-follow**: the card being read scrolls into view and the current sentence is highlighted. Manual
   scrolling pauses follow for 2.5 seconds; turn it off entirely in settings.
 

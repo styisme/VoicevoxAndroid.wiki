@@ -35,7 +35,7 @@ Otherwise other apps keep using the system voice.
 
 ## 5. Diagnostics
 
-"Share diagnostic log" / "Copy diagnostic log": recent actions, engine state, export trace. Both are plain text —
+"Share diagnostics" / "Copy diagnostics": recent actions, engine state, export trace. Both are plain text —
 send this (not a screenshot) when reporting an issue.
 
 There is also "Report an issue" (opens GitHub Issues) and the crash file in the app's `crash/` directory, kept

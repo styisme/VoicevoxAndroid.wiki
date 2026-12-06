@@ -45,8 +45,9 @@ See [Voicebanks](Voicebanks-en). Three routes:
 - **Voicebanks → Install from GitHub…** (reads the official VOICEVOX voicebank repository)
 - A local **`.vvm`** model file
 
-Singing additionally needs **`s0.vvm`** (the singing model); without it the sing screen says
-"no singing voicebank".
+Singing is covered too: **`s0.vvm`** (the singing model, ~125 MB, ~30 characters) ships inside the APK, so there's nothing
+extra to download. (A trimmed build without `assets/models/s0.vvm` is the only case where the sing screen
+says "no singing voicebank".)
 
 ## 5. Confirm it works
 
@@ -59,7 +60,7 @@ renderer are all fine.
 
 | Item | Rough size |
 |---|---|
-| APK | 216 MB (one talking model plus base resources) |
+| APK | 216 MB (talking `0.vvm` 57 MB + singing `s0.vvm` 125 MB + dictionary) |
 | Unpacked private storage | comparable to the APK |
 | Each extra voicebank | 20–80 MB |
 | Synthesis cache | grows with use; clearable in settings |

@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Belongs to | OpenUtau / UTAU world | VOICEVOX editor | This app |
 | Contents | Singing tracks (notes, lyrics, pitch, multi-track) | Talk (`talk`) or song (`song`) | Everything: multi-track, audio tracks, pitch, **volume**, **vibrato**, bindings |
-| Volume curve | ❌ | ❌ | ✅ |
+| Dynamics curve | ❌ | ❌ | ✅ |
 | Vibrato (depth/rate/delay) | ⚠️ different semantics | ❌ | ✅ |
 | Audio tracks | ❌ | ❌ | ✅ (metadata only) |
 | Usable elsewhere | ✅ OpenUtau | ✅ VOICEVOX editor | ❌ this app only |

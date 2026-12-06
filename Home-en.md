@@ -46,7 +46,7 @@ the [piano roll](Piano-Roll-en).
 | [Talk](Talk-en) | Sentence splitting, cards, replay, auto-follow, single-sentence synth, export |
 | [Singing](Sing-en) | From an empty roll to a sung take; importing UST/USTX/VVPROJ |
 | [Piano roll](Piano-Roll-en) | Tools, gestures, multi-select, copy/paste/transpose, snap, undo, loop |
-| [Expression](Expression-en) | Pitch pencil, volume curve, the three vibrato knobs, `＋` hold notes |
+| [Expression](Expression-en) | Pitch pencil, dynamics curve, the three vibrato knobs, `＋` hold notes |
 | [Export](Export-en) | WAV/MP3 parameters, windowed rendering, cancelling, troubleshooting |
 | [Projects & formats](Projects-en) | What each format can store, auto-detect, bindings and "Sync to" |
 | [Voicebanks](Voicebanks-en) | Bundled / on-demand / from GitHub / local |
@@ -62,7 +62,7 @@ the [piano roll](Piano-Roll-en).
 
 - Current version **0.29.0** (`versionCode 37`)
 - **Android 8.0 (API 26)+**, arm64 device
-- APK about 216 MB; voicebanks download on demand on top of that
+- APK about 216 MB (57 MB talking + 125 MB singing model, both inside); the first launch unpacks about 184 MB more
 - Signature is always `CN=styisme`, so upgrades install **over the top** and keep drafts and projects
 
 ## Downloads

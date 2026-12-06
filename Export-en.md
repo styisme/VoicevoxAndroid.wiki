@@ -39,13 +39,13 @@ The UI shows "Rendering window i/N…", and "Cancel export" stops after the curr
 
 | Symptom | Likely cause | Fix |
 |---|---|---|
-| Export stalls | Engine chewing a very long section | Already windowed; if it persists, read the diagnostic log |
+| Export stalls | Engine chewing a very long section | Already windowed; if it persists, read the diagnostics log |
 | 0-byte file | No write permission at the target / disk full | Save into "Download", free some space |
 | "N windows failed" | A note with absurd pitch/volume after clamping still failing | Check `diag/export.log` |
 | Audio shorter than expected | Pre-0.27.0 rounding loss | Upgrade |
 | Plays fine, export crashes | Pre-0.27.0 bug | Upgrade |
 
-Logs: Settings → "Share diagnostic log" / "Copy diagnostic log"; they include recent actions and the export trace.
+Logs: Settings → "Share diagnostics" / "Copy diagnostics"; they include recent actions and the export trace.
 
 ## 5. Before publishing
 

@@ -45,7 +45,9 @@ Get-FileHash .\VoicevoxAndroid-0.29.0-arm64-v8a-release.apk -Algorithm SHA256
 - **管理声库 → 从 GitHub 安装…**：直接读 VOICEVOX 官方声库仓库。
 - **本地 `.vvm` 文件**：自己编译或别人给的模型。
 
-歌唱要额外一个 **`s0.vvm`（歌唱模型）**，没装的话唱歌页会说「没有歌唱声库」。
+歌唱模型 **`s0.vvm`（约 125 MB，约 30 个角色）是随包内置的**，装完就能唱，不用另外下载。
+
+> 装的是精简包（自己裁掉了 assets 里的 `s0.vvm`）时，唱歌页才会说「没有歌唱声库」。
 
 ## 五、验证装好了
 
@@ -57,7 +59,7 @@ Get-FileHash .\VoicevoxAndroid-0.29.0-arm64-v8a-release.apk -Algorithm SHA256
 
 | 项目 | 大约占用 |
 |---|---|
-| APK 本身 | 216 MB（含一个说话模型与基础资源） |
+| APK 本身 | 216 MB（说话 `0.vvm` 57 MB + 歌唱 `s0.vvm` 125 MB + 词典） |
 | 首次展开后的私有目录 | 与 APK 内资源相当 |
 | 每装一个声库 | 20–80 MB |
 | 合成缓存 | 随使用增长，可在设置里清 |

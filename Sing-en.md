@@ -8,9 +8,9 @@ phone.
 
 | Where | What |
 |---|---|
-| Top "Singer" | Which singing style; empty if `s0.vvm` isn't installed |
+| Top "Singer" | Which singing style: the bundled `s0.vvm`, 82 singing styles; the score-reading teacher is 波音リツ / normal (6000) |
 | Top "Tempo (BPM)" | Tempo for the whole song |
-| Middle | The roll: notes, pitch curve, volume curve |
+| Middle | The roll: notes, tuning curve, dynamics curve |
 | Bottom toolbar | Select / box / note / erase / volume, snap, undo-redo |
 | Bottom buttons | Sing / Stop |
 | Track bar | Multi-track: add, switch, mute, solo, gain, pan |

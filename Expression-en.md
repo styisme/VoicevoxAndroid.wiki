@@ -11,12 +11,12 @@ this app's own project data** (draft and `.vvmproj`) — exporting `.ustx` / `.v
 
 Typical uses: a long note falling 0.3 semitones at the tail; or lifting one note 0.2 semitones to fix a flat.
 
-## 2. Volume curve
+## 2. Dynamics curve (力度)
 
-- Pick the "Volume" tool and drag horizontally: **the middle line is the original volume**, up is louder
+- Pick the "Dynamics" tool and drag horizontally: **the middle line is the original volume**, up is louder
   (up to 4×), down is softer (down to silence).
 - Linearly interpolated between points; an empty curve means 1.0 everywhere.
-- Menu "Clear volume curve" resets it.
+- Menu "Clear dynamics" resets it.
 
 This is a per-point multiplier, not the track fader — the latter is the dB field in the track bar.
 Typical uses: first note of a phrase at 0.85, phrase ending fading to 0.6. Immediately less machine-like.

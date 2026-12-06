@@ -14,7 +14,7 @@ The toolbar decides what pressing on empty space does:
 | **Box** | Drag a rectangle to select (additive) | Same as select |
 | **Note** | Tap = new note (snapped duration) | Drag = move |
 | **Erase** | Swipe to delete | Swipe to delete |
-| **Volume** | Drag horizontally to draw the volume curve | Drag to set volume at that point |
+| **Dynamics** | Drag horizontally to draw the dynamics curve | Drag to set the dynamics at that point |
 
 Scrolling/zooming: scroll vertically for range, horizontally for time. Three vertical zoom levels in the menu:
 "Taller rows", "More notes on screen", "Fit all notes".
@@ -81,11 +81,11 @@ Menu "Follow playback: on/off". Scrolls to keep the playhead visible — essenti
 | Sync to xxx | Appears after exporting `.ustx` / `.vvproj`; writes straight back |
 | Import audio track… | Backing or reference audio |
 | Load demo / Clear | Demo melody / clear the current track |
-| Clear pitch / Clear volume curve | Wipe a curve |
+| Clear tuning / Clear dynamics | Wipe a curve |
 | Vibrato… | Add vibrato to selected notes |
 | Hold (＋) | Mark selected notes as holds / unmark |
-| Auto split | Split lyric-with-spaces notes into syllables |
+| Auto-split syllables | Split lyric-with-spaces notes into syllables |
 | Transpose… / Copy / Paste / Delete selection | Batch editing |
 | Loop / Follow playback / three zoom levels | View |
-| Play from start / Clear synthesis cache | Playback and cache |
+| Play from the beginning / Clear synth cache | Playback and cache |
 | Cancel export | Only while exporting |

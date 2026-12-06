@@ -10,11 +10,14 @@ In order:
    try again — this is the single most common cause.
 4. Are you on the right voicebank? A voicebank whose model isn't installed is listed but silent — check
    [Voicebanks](Voicebanks-en).
-5. Still nothing: Settings → share diagnostic log and open an issue.
+5. Still nothing: Settings → Share diagnostics and open an issue.
 
 ## Singing is silent
 
-- Is "Singer" at the top empty / "no singing voicebank"? You're missing `s0.vvm` — download it in Voices.
+- Is the top "Singer" empty / "no singing voicebank"? The official APK bundles `s0.vvm`, so this means a
+trimmed build, or the first-launch unpacking was killed — restart and let it finish.
+- "This model can't parse a score" means the singing teacher isn't a `sing`-type style (the bundled
+  波音リツ / normal, 6000); `frame_decode` styles are singers only.
 - Do the notes have lyrics? A blank lyric isn't sung.
 - Is some track **soloed** while you're editing another? Solo mutes everything else.
 - Is the track muted, or "Gain" pushed to a very negative dB?
@@ -22,7 +25,7 @@ In order:
 ## Export produces a 0-byte file
 
 Almost always the destination. Pick "Download" or a folder you own; check free space. If the path is fine, look at
-Settings → diagnostic log for the actual error.
+Settings → diagnostics for the actual error.
 
 ## Can it sing in Chinese?
 
@@ -65,4 +68,4 @@ There's one draft per screen (talk / sing). Opening another project replaces it.
 ## Where do I report problems?
 
 [Issues](https://github.com/styisme/VoicevoxAndroid/issues) — with the version, Android version, phone model, and
-**the diagnostic log text** (a screenshot of the screen usually doesn't help).
+**the diagnostics text** (a screenshot of the screen usually doesn't help).

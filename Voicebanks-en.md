@@ -11,8 +11,8 @@ without a voicebank — a song also needs the singing model (below).
 
 ## 2. The singing model `s0.vvm`
 
-Singing uses a model of its own (`s0.vvm`, tens of MB). Without it the sing screen's singer is empty and singing
-does nothing. It is not bundled (would add tens of MB to the APK); download it from Voicebanks.
+Singing uses a model of its own (`s0.vvm`), also bundled: about 30 characters and 82 singing styles (only 波音リツ is `sing`, the rest are `frame_decode`),
+plus the teacher 波音リツ (6000). No separate download.
 
 ## 3. Three ways to add voices
 
@@ -39,7 +39,7 @@ set. It also works with a local `.vvm` you got from somewhere else.
 |---|---|
 | Bundled model | included in the 216 MB APK |
 | Each extra talking model | 20–80 MB |
-| Singing model `s0.vvm` | tens of MB |
+| Singing model `s0.vvm` (bundled) | ~125 MB |
 
 All in app-private storage, so uninstalling wipes them (re-download afterwards). Downloaded models can be cleared
 in Voicebanks.
