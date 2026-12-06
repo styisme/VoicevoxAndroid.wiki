@@ -11,7 +11,7 @@ phone.
 | Top "Singer" | Which singing style: the bundled `s0.vvm`, 82 singing styles; the score-reading teacher is 波音リツ / normal (6000) |
 | Top "Tempo (BPM)" | Tempo for the whole song |
 | Middle | The roll: notes, tuning curve, dynamics curve |
-| Bottom toolbar | Select / box / note / erase / volume, snap, undo-redo |
+| Bottom toolbar | Select / box / note / erase / dynamics, snap, undo-redo |
 | Bottom buttons | Sing / Stop |
 | Track bar | Multi-track: add, switch, mute, solo, gain, pan |
 
@@ -75,7 +75,7 @@ Rendered windows are cached (same notes/pitch/volume → read from disk), so the
 
 1. Import the original `.ustx` (or multi-select `.ust` files).
 2. Pick a singer per track, press "Sing" and listen.
-3. Off-pitch spots: use the pitch tool and drag the curve back.
+3. Off-pitch spots: use the Tune tool and drag the curve back.
 4. Long notes need vibrato: select them → "Vibrato…" → depth 0.3, rate 5.5, delay 0.2.
 5. "One syllable held two and a half beats": stretch the note, or add a note with lyric `＋`
    (see [Expression](Expression-en)).

@@ -5,9 +5,9 @@ this app's own project data** (draft and `.vvmproj`) — exporting `.ustx` / `.v
 
 ## 1. Pitch pencil
 
-- Pick the "Pitch" tool, then **drag horizontally on a note** to draw an offset curve, ±12 semitones.
+- Pick the "Tune" tool, then **drag horizontally on a note** to draw an offset curve, ±12 semitones.
 - Stored as points (`position` in ticks + `semitone`), linearly interpolated, ends held.
-- Menu "Clear pitch" wipes the track's curve.
+- Menu "Clear tuning" wipes the track's curve.
 
 Typical uses: a long note falling 0.3 semitones at the tail; or lifting one note 0.2 semitones to fix a flat.
 
