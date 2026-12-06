@@ -16,12 +16,12 @@ plus the teacher 波音リツ (6000). No separate download.
 
 ## 3. Three ways to add voices
 
-### A. Voicebanks → Download
+### A. Manage voicebanks → Download
 
 Lists installable voicebanks with size and checksum. Downloads show progress and **resume**; the checksum is
 verified before installing. No restart needed: the list updates, and the model is hot-loaded on first use.
 
-### B. Voicebanks → "Install from GitHub…"
+### B. Manage voicebanks → "Install from GitHub…"
 
 Reads the official VOICEVOX voicebank repository and lists what you don't have yet. Handy for grabbing a whole
 set. It also works with a local `.vvm` you got from somewhere else.

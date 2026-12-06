@@ -41,8 +41,8 @@ Stuck at `Initialisation failed`? Read the log at the bottom, then check [FAQ](F
 
 See [Voicebanks](Voicebanks-en). Three routes:
 
-- **Voicebanks → Download** (checksum + resume, hot-loaded)
-- **Voicebanks → Install from GitHub…** (reads the official VOICEVOX voicebank repository)
+- **Manage voicebanks → Download** (checksum + resume, hot-loaded)
+- **Manage voicebanks → Install from GitHub…** (reads the official VOICEVOX voicebank repository)
 - A local **`.vvm`** model file
 
 Singing is covered too: **`s0.vvm`** (the singing model, ~125 MB, ~30 characters) ships inside the APK, so there's nothing
