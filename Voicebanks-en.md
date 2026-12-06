@@ -6,8 +6,8 @@ Every voice is a **style** of a **character**: same character, different reading
 Each style is one `styleId` (`0` = ずんだもん / normal, `1` = ずんだもん / あまあま, …), and that number is what a
 `.vvproj` / `.ustx` stores, what the talk screen's dropdown picks, what the sing screen's "Singer" names.
 
-Bundled with the APK: one talking model plus base resources. "Bundled" does **not** mean you can synthesise
-without a voicebank — a song also needs the singing model (below).
+Bundled with the APK: the talking model `0.vvm` (~57 MB) **and** the singing model `s0.vvm` (~125 MB), so both
+modes work right after installing. Additional characters are what the three routes below are for.
 
 ## 2. The singing model `s0.vvm`
 
