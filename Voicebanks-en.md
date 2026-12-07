@@ -14,7 +14,7 @@ modes work right after installing. Additional characters are what the three rout
 Singing uses a model of its own (`s0.vvm`), also bundled: about 30 characters and 82 singing styles (only 波音リツ is `sing`, the rest are `frame_decode`),
 plus the teacher 波音リツ (6000). No separate download.
 
-## 3. Three ways to add voices
+## 3. Three ways to add voices (the third one actually works since 0.31.0)
 
 ### A. Manage voicebanks → Download
 
@@ -26,12 +26,31 @@ verified before installing. No restart needed: the list updates, and the model i
 Reads the official VOICEVOX voicebank repository and lists what you don't have yet. Handy for grabbing a whole
 set. It also works with a local `.vvm` you got from somewhere else.
 
-### C. A local `.vvm` file
+### C. Manage voicebanks → "Import voicebank…" (0.31.0)
 
-`.vvm` is just a zip (ONNX model + metadata). Pick one, confirm, and it's installed.
+Your own model, or one somebody sent you, now has a proper route: tap **"Import voicebank…"** in the
+top-right → pick the file in the system picker → it is copied into `filesDir/voicevox/models/` →
+validated → hot-loaded, **no restart**. The new characters appear immediately in the talk screen, the sing
+screen and the system TTS voice list.
 
-> Be careful which `.vvm`s you install: a malicious one can crash the app. Only take them from the official
-> VOICEVOX source or people you trust.
+**The other way: tap the `.vvm` in a file manager** → "open with" → VOICEVOX Mobile. It lands on the
+voicebank screen and starts importing. Still one launcher icon, and the project entries are unaffected.
+
+These cases are refused, each with its own message:
+
+| Situation | Result |
+|---|---|
+| Name collides with a bundled pack (`0.vvm` / `s0.vvm`) | Refused — overwriting it would clash with the loaded model id |
+| A file with that name already exists | Refused — rename it, or delete the old one first |
+| The same voicebank imported again under a new name | Caught by model id: "already loaded" |
+| Not a `.vvm` at all (zip / image / text) | Fails the CORE parse before it lands; the copy is deleted |
+| Built for a different CORE version (not 0.17) | Same — "not a usable voicebank" |
+
+**Replacing a character's model**: CORE can load models but cannot unload one. Delete the old entry under
+"My voicebanks", restart, then import the new one.
+
+> A `.vvm` is a model file the engine executes. Only install models from the official release or authors
+> you trust — a bad one will not steal data, but it can crash the app.
 
 ## 4. Where they live, how much they cost
 

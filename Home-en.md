@@ -33,6 +33,7 @@ the [piano roll](Piano-Roll-en).
 | **Singing** | Draw notes on a piano roll with kana lyrics; multi-track plus audio tracks; hold notes, vibrato, volume, pitch tuning | Sing screen |
 | **Import other projects** | `.ustx` / `.ust` / `.vvproj` (both talk and song) / our own `.vvmproj` | "Open file…" menu |
 | **Open from a file manager** | Tap the file → "open with" → this app; it picks the right screen | System file manager |
+| **Import your own voicebank** | "Import voicebank…" and pick a `.vvm`, or tap one in a file manager; it is live without a restart | Manage voicebanks |
 | **Export** | Talk: one WAV per sentence or all as a zip; Sing: WAV or MP3 | Menus |
 | **Act as system TTS** | Other apps calling `TextToSpeech.speak()` use these voices | Settings → System speech |
 | **Offline** | Engine, voicebanks, dictionary all local | — |
