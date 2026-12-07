@@ -52,6 +52,7 @@ the [piano roll](Piano-Roll-en).
 | [Export](Export-en) | WAV/MP3 parameters, windowed rendering, cancelling, troubleshooting |
 | [Projects & formats](Projects-en) | What each format can store, auto-detect, bindings and "Sync to" |
 | [Voicebanks](Voicebanks-en) | Bundled / on-demand / from GitHub / local |
+| [Guide (in the app)](Guide-en) | Nine chapters, asked once on first launch, start anywhere |
 | [Settings](Settings-en) | Language, GPU, cache, system speech parameters, diagnostics |
 | [Local API](Local-API-en) | Lend the voicebank to other apps: ENGINE API and UtauTTS protocol |
 | [FAQ](FAQ-en) | No sound, crashes, interrupted exports, singing in Chinese… |

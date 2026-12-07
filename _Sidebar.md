@@ -8,6 +8,7 @@
 <summary><b>中文手册</b></summary>
 
 - [安装与首次启动](Install)
+- [操作指南（应用内）](Guide)
 - [说话页](Talk)
 - [唱歌页](Sing)
 - [钢琴帘](Piano-Roll)
@@ -27,6 +28,7 @@
 <summary><b>English guide</b></summary>
 
 - [Install](Install-en)
+- [Guide (in the app)](Guide-en)
 - [Talk](Talk-en)
 - [Singing](Sing-en)
 - [Piano roll](Piano-Roll-en)
@@ -46,6 +48,7 @@
 <summary><b>日本語ガイド</b></summary>
 
 - [インストール](Install-ja)
+- [操作ガイド(アプリ内)](Guide-ja)
 - [読み上げ](Talk-ja)
 - [歌唱](Sing-ja)
 - [ピアノロール](Piano-Roll-ja)
