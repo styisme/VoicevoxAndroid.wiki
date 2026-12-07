@@ -4,15 +4,31 @@ The app ships a nine-chapter guide, running from "make one sentence speak" all t
 "lend the voicebanks to your computer". This page is its table of contents and entry points,
 for anyone who wants to read it before installing.
 
+## Six stops in one run (0.34.0)
+
+The button on the home page no longer just walks the chat screen: it strings six feature screens into one route.
+
+```
+chat → voicebanks → singing → one-line synthesis → system read-aloud → settings and the API
+```
+
+Each segment's last step reads "Next: ..." and carries you over, and the next screen puts its own overlay on.
+After the sixth stop it returns to chat and clears the tour screens so they do not linger. 18 steps in total.
+
+Three entry points lead to the same content: the toolbar icon on the home page (the whole route), the first-run
+prompt (accept and it starts), and the settings card (the written contents, from which any single chapter can run
+its own page tour). The bubble is a Material 3 card, the highlight ring uses the theme primary, and both light
+and dark follow the theme.
+
 ## How to open it
 
 | Entry | What you land on |
 |---|---|
 | **First launch** | asks once "Walk through it with me?". Accepting **starts the tour right on the chat page**, no jump to another screen; skipping means never asked again |
-| Chat overflow menu → **Guide** | Contents |
+| **Guide icon** in the chat toolbar | the whole route, six stops |
 | Settings → the **Guide** card → Open the guide | Contents |
 
-Skipping the first-run prompt never loses it: the guide has no "read" state, and both entries stay.
+Skipping the first-run prompt never loses it: the guide has no "read" state, and all three entries stay.
 
 ## The nine chapters
 
