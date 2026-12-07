@@ -8,7 +8,7 @@ for anyone who wants to read it before installing.
 
 | Entry | What you land on |
 |---|---|
-| **First launch** | Asks once: "Want the guided tour?" Start goes straight into chapter 1; Skip means it never asks again |
+| **First launch** | asks once "Walk through it with me?". Accepting **starts the tour right on the chat page**, no jump to another screen; skipping means never asked again |
 | Chat overflow menu → **Guide** | Contents |
 | Settings → the **Guide** card → Open the guide | Contents |
 
@@ -26,22 +26,22 @@ Skipping the first-run prompt never loses it: the guide has no "read" state, and
 8. **Local API** — lend the voicebanks to software on your computer.
 9. **Settings, language, logs** — every remaining switch lives here.
 
-## Inside a chapter it is one step at a time
+## The page is dimmed, one spot is lit, your tap moves it
 
-A chapter is not an essay, it is a sequence of actions. The screen only ever shows **the current step**:
+Since 0.33.0 the guide is not only text: on the real screen everything is dimmed except one hole where the tap
+belongs, with a small bubble saying what this step is about.
 
-- The card first says **what to tap now** (for example, "open the menu at the top right of the chat page"), then
-  **what should appear** (for example, "the menu opens downward, first item is the guide"). The second half is a
-  check the user can perform, instead of tapping and hoping.
-- Tap **"Done, next step"** to advance. Finished steps collapse into checked lines above, so scrolling never loses
-  the count.
-- Rotating the screen restores the current step, not step 1.
-- The last step of the last chapter becomes **"That is this chapter"**: a wrap-up, a button into the real screen,
-  and "Read this chapter again".
+- **The tap is forwarded to the real control**, not simulated on its behalf: the dropdown really opens, the button
+  really spins, so what you see is your own tap.
+- **Tapping elsewhere does not count**: touches outside the hole are swallowed so a stray finger cannot hit
+  another button; miss it and the step stays put, without nagging.
+- **The hole follows the layout**: when the keyboard pushes the screen up or a list scrolls, it is re-measured
+  every 400 ms instead of staying where it was.
+- **The last step may only explain**: the top-right menu opens a menu that would push the overlay away, so that
+  step just highlights and continues from the bubble button.
 
-42 steps across nine chapters: 5 for making a sentence sound, 5 for cards and continuous play, 5 for voicebanks,
-5 for single-sentence synthesis, 6 for singing, 4 for project files, 4 for system read-aloud, 4 for the local API,
-4 for settings and logs.
+Four steps on chat (pick a voice, type a line, tap synthesize, top-right menu) and four on singing (pick a singer,
+add a track, tap the piano roll, export menu). Other screens have no on-screen tour yet and use the text version.
 
 ## When a step does not work
 
