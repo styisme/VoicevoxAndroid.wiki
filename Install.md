@@ -4,7 +4,7 @@
 
 每个版本两个 APK，按 CPU 架构二选一：
 
-| 文件 | 给谁用 | 大小（0.42.0） |
+| 文件 | 给谁用 | 大小（0.42.1） |
 |---|---|---|
 | `VoicevoxAndroid-<版本>-arm64-v8a-release.apk` | **绝大多数手机**（骁龙/天玑/麒麟近代机型都是 arm64） | 226.6 MB |
 | `VoicevoxAndroid-<版本>-x86_64-release.apk` | 安卓模拟器（x86_64 镜像）、部分 Chromebook | 227.1 MB |
@@ -14,9 +14,9 @@
 下载页还带 `SHA256SUMS-<版本>.txt`，想核验：
 
 ```bash
-sha256sum -c SHA256SUMS-0.42.0.txt
+sha256sum -c SHA256SUMS-0.42.1.txt
 # Windows PowerShell：
-Get-FileHash .\VoicevoxAndroid-0.42.0-arm64-v8a-release.apk -Algorithm SHA256
+Get-FileHash .\VoicevoxAndroid-0.42.1-arm64-v8a-release.apk -Algorithm SHA256
 ```
 
 ## 二、安装

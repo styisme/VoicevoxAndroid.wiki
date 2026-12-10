@@ -9,6 +9,10 @@
 4. Still silent: Settings → "Share diagnostics" and look for engine errors.
 
 ## System TTS: I selected the app but other apps stay silent
+- If the system page still says "Default language status: Chinese (China) not supported" with the sample greyed out,
+  that is the second handshake fixed in 0.42.1: the framework passes `zho-CHN` and requires `loadVoice` to succeed,
+  while the old build could not resolve a placeholder voice before the engine had warmed up. After upgrading to
+  0.42.1, switch the preferred engine away and back once so the system re-enumerates voices.
 
 - Check the status line in Settings → "System speech" — it reports the system's current preferred engine.
 - Huawei EMUI / HarmonyOS probes with `CHECK_TTS_DATA` before accepting an engine. Since 0.41.1 this app answers
