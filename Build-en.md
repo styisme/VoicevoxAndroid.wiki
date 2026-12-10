@@ -18,7 +18,7 @@ export JAVA_HOME=/path/to/jdk-17
 export PATH="$JAVA_HOME/bin:$PATH"
 echo "sdk.dir=/path/to/android-sdk" > local.properties
 
-./gradlew --offline testDebugUnitTest    # all tests (70 at 0.29.0)
+./gradlew --offline testDebugUnitTest    # all tests (149 at 0.42.0)
 ./gradlew --offline compileDebugKotlin   # compile only
 ./gradlew --offline assembleRelease      # the APK
 ```

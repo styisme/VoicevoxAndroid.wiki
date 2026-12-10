@@ -1,11 +1,11 @@
-# VOICEVOX Mobile — User Guide
+# VOICEVOX Mobile — user manual
 
-[![version](https://img.shields.io/badge/version-0.29.0-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
+[![version](https://img.shields.io/badge/version-0.42.0-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/styisme/VoicevoxAndroid/blob/main/LICENSE)
 
-**VOICEVOX's offline speech synthesis, running on Android**: talking (card-based reading), singing (a piano roll
-in the spirit of OpenUtau), and a system TTS engine other apps can call. Everything runs on the device — no
-network, no text leaves the phone.
+**VOICEVOX's offline speech synthesis, on Android**: talking (one card per sentence), singing (piano roll), and a
+system TTS engine other apps can call. Engine, voicebanks and dictionary all ship in the APK — it works offline and
+never uploads your text.
 
 🌐 [中文](Home) · **English** · [日本語](Home-ja)
 
@@ -13,67 +13,77 @@ network, no text leaves the phone.
 
 ## Three minutes to first sound
 
-1. **Install the APK** from [Releases](https://github.com/styisme/VoicevoxAndroid/releases) — take the
-   `arm64-v8a` one for almost every phone. You'll need to allow installing from unknown sources.
-   Details: [Install](Install-en).
-2. **Wait for the first launch** to unpack models and dictionaries (seconds to a minute, with a progress
-   percentage).
-3. **Say something**: open the talk screen, type, press send. No sound? See [FAQ](FAQ-en).
+1. **Install the APK**: grab the `arm64-v8a` build from [Releases](https://github.com/styisme/VoicevoxAndroid/releases)
+   and allow "install from unknown sources". Choosing a package is covered in [Install](Install-en).
+2. **Finish the first-run setup**: nine pages; the terms page only unlocks after you scroll to the end, and page 3 can
+   import settings from your old phone (importing jumps straight to the last page).
+3. **Say something**: type in the talk screen and press send. No sound? Start with [FAQ](FAQ-en).
+4. **Want Chinese to sound Chinese**: two switches under Settings → "Chinese reading (ZH→JA)".
+   See [Chinese reading](Chinese-en).
 
-Want to sing? [Singing](Sing-en) → "Load demo" → "Sing". Then draw your own notes with
-the [piano roll](Piano-Roll-en).
+For songs: [Singing](Sing-en) → menu "Load sample", then draw your own in the [piano roll](Piano-Roll-en).
 
 ---
 
 ## What it actually does
 
-| Capability | What it is | Where |
+| Capability | What you get | Where |
 |---|---|---|
-| **Talking** | Text is split into sentence cards, each synthesised and replayable on its own | Talk screen |
-| **Singing** | Draw notes on a piano roll with kana lyrics; multi-track plus audio tracks; hold notes, vibrato, volume, pitch tuning | Sing screen |
-| **Import other projects** | `.ustx` / `.ust` / `.vvproj` (both talk and song) / our own `.vvmproj` | "Open file…" menu |
-| **Open from a file manager** | Tap the file → "open with" → this app; it picks the right screen | System file manager |
-| **Import your own voicebank** | "Import voicebank…" and pick a `.vvm`, or tap one in a file manager; it is live without a restart | Manage voicebanks |
-| **Export** | Talk: one WAV per sentence or all as a zip; Sing: WAV or MP3 | Menus |
-| **Act as system TTS** | Other apps calling `TextToSpeech.speak()` use these voices | Settings → System speech |
-| **Offline** | Engine, voicebanks, dictionary all local | — |
+| **Talking** | Text split into sentence cards, synthesized one by one; replay, edit text, edit mora, batch-adjust | Talk screen |
+| **Singing** | Piano roll, kana lyrics, multiple tracks + audio track, sustain, vibrato, dynamics, tuning | Sing screen |
+| **Reading Chinese** | Mandarin text is mapped to katakana first; optionally the four tones are written into pitch targets | Settings → Chinese reading |
+| **System TTS engine** | Other apps call `TextToSpeech` and get these voices; every character exposes ja / zh / en voices | Settings → System speech |
+| **Importing other projects** | `.ustx` / `.ust` / `.vvproj` (both talking and singing) / native `.vvmproj` | "Open file…" on each screen |
+| **Opening from a file manager** | Tap a project → "Open with" → this app lands on the right screen | System file manager |
+| **Importing voicebanks** | "Import voicebank…" with a `.vvm`, or tap one in a file manager | Voicebanks |
+| **Exporting** | Talk: single WAV, all WAVs in a zip. Sing: WAV, MP3 | Menus |
+| **Moving settings** | Appearance, default voicebanks, reading params, acceleration, reading options and updates as one JSON | Settings → Import / export |
+| **In-app updates** | Checks GitHub and HiWear, GitHub first, then hands the APK to the system installer | Settings → App updates |
+| **Offline** | Engine, voicebanks, dictionary in the APK | — |
 
 ---
 
-## Contents
+## Manual index
 
-| Page | What's inside |
+| Page | Covers |
 |---|---|
-| [Install](Install-en) | Which APK, what the first launch does, how to confirm it works |
-| [Talk](Talk-en) | Sentence splitting, cards, replay, auto-follow, single-sentence synth, export |
-| [Singing](Sing-en) | From an empty roll to a sung take; importing UST/USTX/VVPROJ |
-| [Piano roll](Piano-Roll-en) | Tools, gestures, multi-select, copy/paste/transpose, snap, undo, loop |
-| [Expression](Expression-en) | Pitch pencil, dynamics curve, the three vibrato knobs, `＋` hold notes |
-| [Export](Export-en) | WAV/MP3 parameters, windowed rendering, cancelling, troubleshooting |
-| [Projects & formats](Projects-en) | What each format can store, auto-detect, bindings and "Sync to" |
-| [Voicebanks](Voicebanks-en) | Bundled / on-demand / from GitHub / local |
-| [Guide (in the app)](Guide-en) | Six stops in one route (chat to settings), dimming the screen and walking you through the real controls |
-| [Settings](Settings-en) | Language, GPU, cache, system speech parameters, diagnostics |
-| [Local API](Local-API-en) | Lend the voicebank to other apps: ENGINE API and UtauTTS protocol |
-| [FAQ](FAQ-en) | No sound, crashes, interrupted exports, singing in Chinese… |
+| [Install](Install-en) | Which APK, the nine first-run pages, how to verify it works |
+| [In-app guide](Guide-en) | Six screens, 21 steps: the real UI dimmed except the one spot to tap |
+| [Talk](Talk-en) | Sentence splitting, cards, sequential playback, auto-follow, single-shot synthesis |
+| [Singing](Sing-en) | From an empty melody to a rendered song; UST/USTX/VVPROJ import |
+| [Piano roll](Piano-Roll-en) | Tools, gestures, multi-select, copy/transpose, snapping, undo, loop |
+| [Expression](Expression-en) | Tune pencil, dynamics curve, three vibrato params, the `＋` sustain rules |
+| [Export](Export-en) | WAV / MP3 settings, windowed rendering, cancel, troubleshooting |
+| [Projects & formats](Projects-en) | Four formats, auto-detection, binding, "sync to" |
+| [Voicebanks](Voicebanks-en) | Bundled / on-demand / from GitHub / local import |
+| [Chinese reading](Chinese-en) | Kana approximation of Mandarin, the experimental tone switch, limits |
+| [Settings](Settings-en) | Ten cards: appearance, acceleration, Chinese, updates, cache, API, guide… |
+| [Local API](Local-API-en) | Lending the engine to other software: official ENGINE API + UtauTTS |
+| [FAQ](FAQ-en) | Silence, crashes, broken exports, can Chinese be sung… |
 | [Build](Build-en) | JDK 17 + SDK 34, command line and CI |
-| [Credits](Credits-en) | Code is MIT, voices are not; what to write when publishing |
+| [Credits](Credits-en) | Code is MIT, voices are not; what to credit |
 
 ---
 
 ## Version and requirements
 
-- Current version **0.29.0** (`versionCode 37`)
-- **Android 8.0 (API 26)+**, arm64 device
-- APK about 216 MB (57 MB talking + 125 MB singing model, both inside); the first launch unpacks about 184 MB more
-- Signature is always `CN=styisme`, so upgrades install **over the top** and keep drafts and projects
+- Current version **0.42.0** (`versionCode 59`)
+- Requires **Android 8.0 (API 26)** or newer; the main package targets arm64, and an x86_64 package exists for emulators
+- Download is 226.6 MB (talk `0.vvm` ≈ 57 MB + singing `s0.vvm` ≈ 125 MB + dictionary). After first launch the private
+  directory takes roughly another 230 MB
+- Signature is fixed (`CN=styisme`), so later versions **install over the old one** and keep drafts and projects
 
-## Downloads
+## Download channels
 
-- **GitHub Releases** (with SHA256): <https://github.com/styisme/VoicevoxAndroid/releases>
-- **HiWear**: <https://bbs.hiwear.net/resources/3506>
+- **GitHub Releases** (recommended, ships `SHA256SUMS`): <https://github.com/styisme/VoicevoxAndroid/releases>
+- **HiWear** (faster in mainland China, limited server capacity): <https://bbs.hiwear.net/resources/3506>
 
-## One thing worth saying up front
+Both serve the same signed package; version numbers can lag a day or two behind each other, and the in-app updater
+checks both and takes the higher one.
 
-The **code** is MIT, but the **VOICEVOX voices, VOICEVOX Core and Open JTalk dictionary** shipped alongside it have
-their own terms. Before publishing audio, read [Credits](Credits-en) — a wrong credit line is worse than none.
+## One thing that must be said
+
+The **code** is MIT, but the bundled **VOICEVOX voices, VOICEVOX CORE and the Open JTalk dictionary** each carry their
+own terms. Before publishing audio or video, read [Credits](Credits-en) — a wrong credit string is worse than none.
+Chinese character names in the UI are community translations (following Moegirlpedia article names); they are display
+names only and do not change any character's terms or credit requirements.

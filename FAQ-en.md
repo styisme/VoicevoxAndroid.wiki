@@ -1,71 +1,114 @@
 # FAQ
 
-## No sound at all
+## No sound after installing / stuck on "synthesizing"
 
-In order:
+1. Does the status line read `Ready — N characters / M styles`? If it stopped at `Initialization failed`, check the log.
+2. Is the media volume at zero? This app uses the media stream, not the ringtone stream.
+3. Try a short line (`こんにちは`). Long text is split into sentences first, and the first one takes a few hundred
+   milliseconds to two seconds.
+4. Still silent: Settings → "Share diagnostics" and look for engine errors.
 
-1. Is the phone on **silent**? Voice is media volume — check media volume, not ringtone.
-2. Is the status line "Ready"? "Loading engine" means it isn't up yet.
-3. Did a "Load failed" dialog appear? That's the engine refusing (usually GPU). Go to Settings → **use CPU** and
-   try again — this is the single most common cause.
-4. Are you on the right voicebank? A voicebank whose model isn't installed is listed but silent — check
-   [Voicebanks](Voicebanks-en).
-5. Still nothing: Settings → Share diagnostics and open an issue.
+## System TTS: I selected the app but other apps stay silent
 
-## Singing is silent
+- Check the status line in Settings → "System speech" — it reports the system's current preferred engine.
+- Huawei EMUI / HarmonyOS probes with `CHECK_TTS_DATA` before accepting an engine. Since 0.41.1 this app answers
+  `CHECK_VOICE_DATA_PASS`, so "select it, leave, and it reverts" is fixed; upgrade if you are on an older build.
+- "Language not supported (Chinese, China)" in the system screen was also an old bug: the old code returned
+  `LANG_COUNTRY_AVAILABLE(2)`, which AOSP's `getDefaultVoiceNameFor()` rejects, leaving the default voice null. Since
+  0.41.1 an exact language+country match returns 3, language-only or mismatched country returns 1.
+- Each character now exposes `-ja`, `-zh` and `-en` voices (old `voicevox-<id>` names still work). For Chinese text pick
+  the `-zh` one.
 
-- Is the top "Singer" empty / "no singing voicebank"? The official APK bundles `s0.vvm`, so this means a
-trimmed build, or the first-launch unpacking was killed — restart and let it finish.
-- "This model can't parse a score" means the singing teacher isn't a `sing`-type style (the bundled
-  波音リツ / normal, 6000); `frame_decode` styles are singers only.
-- Do the notes have lyrics? A blank lyric isn't sung.
-- Is some track **soloed** while you're editing another? Solo mutes everything else.
-- Is the track muted, or "Gain" pushed to a very negative dB?
+## Chinese still sounds like Japanese
 
-## Export produces a 0-byte file
+That is the default: **"Chinese tones (experimental)" is off**, so only layer one (hanzi → katakana) is active. The tones
+do not touch pitch and the sentence follows the engine's automatic prosody — a Japanese-style overall rise.
 
-Almost always the destination. Pick "Download" or a folder you own; check free space. If the path is fine, look at
-Settings → diagnostics for the actual error.
+Enable Settings → "Chinese reading (ZH→JA)" → "Chinese tones (experimental)", keep strength at 1.0, and read the same
+sentence again. See [Chinese reading](Chinese-en).
 
-## Can it sing in Chinese?
+## With tones on, some characters lose their tone / the rhythm sounds like a telegraph
 
-Not directly. The engine sings **kana**; kanji must be converted to kana by you, and Chinese syllables need to be
-written as the nearest kana. Some people do this by converting pinyin to kana readings; results vary. Singing in
-Chinese really needs a Chinese-capable singing model, which VOICEVOX doesn't provide — this app can't fix that.
+- **When syllable count and phrase count disagree, the phrase is skipped** (changing fewer sentences beats misaligning),
+  so a few sentences end up with some characters toned and others not.
+- The method requires one phrase per syllable, so the rhythm is inevitably choppier than automatic prosody. Lower the
+  strength to 0.75 or turn it off.
+- Strength 2.0 is deliberately exaggerated, for confirming that it moves — not for daily listening.
 
-## Can it read Chinese aloud?
+## I changed the tone strength and hear no difference
 
-Talking is the same engine, so Japanese kana/kanji only. A Chinese paragraph will be read with Japanese readings —
-usually nonsense, though "kanji-only sentences" sometimes come out oddly readable. For Chinese TTS, use a Chinese
-engine.
+First check that "Read Chinese as approximate Mandarin" is on — the whole group is greyed out when it is off. Then check
+that the sentence is **pure hanzi**: text containing kana is treated as Japanese and never converted or toned. Finally,
+both switches are in the cache key so it should re-synthesize; if in doubt, clear the synthesis cache in Settings.
 
-## Why only kana as lyrics?
+## Can Chinese be sung?
 
-Because that's what the engine takes: it wants a syllable to sing (a mora), not a word. That's an engine limit,
-not a UI shortcut.
+- **Read**: yes, as above.
+- **Sing**: lyrics must end up as kana, but the lyric editor accepts hanzi alone and converts on save (`ZhJa.convert`).
+  Pitch comes entirely from your notes; **the four tones do not participate in singing**.
+- For exact control, write kana directly in the lyric box (`ま` `ま` `ま` `ま`).
 
-## A long song swallows the app or restarts
+## "No singing voicebank (s0.vvm missing)"
 
-Big songs used to exhaust memory. Since 0.27.0 export renders in 512-frame windows with bounded memory, so this
-should be gone. If it still happens, note the length and open an issue.
+The official package bundles `s0.vvm`; a normal install never shows this. Two cases: someone's trimmed build with the model
+removed, or resource unpacking was killed halfway — restart and let the progress finish.
 
-## Importing a `.vvproj` says `audioItems is missing`
+The related "this model cannot parse a score" means the singing style must be of type `sing` (bundled: 波音リツ /
+ノーマル); `frame_decode` styles produce that message.
 
-That file is a **singing** project (VOICEVOX editor's song projects have no `talk`), or it's a broken export. Since
-0.29.0 the app detects this: on the sing screen it imports directly; on the talk screen it offers to take you to
-the sing screen. Upgrading solves it.
+## Notes on the sing screen but silence
 
-## "Signature mismatch" / can't install over the old one
+- Every singing track needs a **singer**; importing `.ustx` fills a default, but if you cleared it manually the track is silent.
+- Is another track soloed? One solo mutes the rest.
+- Check the track's volume (dB).
 
-APKs must come from the same signer. Every official build is `CN=styisme`. If you're upgrading from a build
-someone else compiled, uninstall first — that wipes drafts and voicebanks, so export projects first.
+## Export is 0 bytes / fails halfway
 
-## Drafts overwritten
+- Pick another save location ("Download" is safest) and check free space.
+- The pre-0.27.0 "export crashes midway" bug is fixed; upgrade.
+- "N windows failed to synthesize" means those segments are silent; the reason is in `export.log` inside the diagnostics.
 
-There's one draft per screen (talk / sing). Opening another project replaces it. Keep important work as
-`.vvmproj`.
+## A very long note crashes or stalls the export
 
-## Where do I report problems?
+Long notes explode the engine's frame count. Since 0.27.0 a merged sustain is capped at 30 seconds and export renders in
+512-frame windows, so the whole song is never aborted. If it still happens, split that note in two and join with `＋`.
 
-[Issues](https://github.com/styisme/VoicevoxAndroid/issues) — with the version, Android version, phone model, and
-**the diagnostics text** (a screenshot of the screen usually doesn't help).
+## Opening a `.vvproj` says "audioItems is missing"
+
+You opened a **singing** project. Since 0.29.0 the app detects this and forwards you to the sing screen; older builds
+need "Import .vvproj" on the sing screen.
+
+## The first-run setup keeps appearing / I want to see it again
+
+- It only appears on a fresh install or when configuration is wiped; upgraded phones already have configuration and are
+  not intercepted.
+- To re-run it deliberately: "Re-run first-run setup" at the bottom of Settings. Language, acceleration, API port,
+  voicebanks and projects are untouched.
+- If it was killed, the next launch resumes on the same page, not back at the welcome page.
+
+## Where is the guide?
+
+One place only: the "Guide" card in Settings. The toolbar icon in the talk screen, the first-launch prompt and the text
+index were all removed in 0.41.0. Page 8 of the first-run setup can also start it.
+
+## Update check fails / two download sources
+
+- It queries GitHub (`releases.atom`, avoiding the REST IP limit) and HiWear, and takes the higher version; the two can drift.
+- Failures are usually network. Try "Check now" later; the launch check is silent and never interrupts.
+- Both sources serve the same signed package. GitHub is the release source and recommended; HiWear is faster in mainland
+  China but has limited capacity.
+
+## Install-over fails / signature mismatch
+
+Only install packages from this repository's Releases (signature `CN=styisme`). A package re-signed elsewhere must be
+uninstalled first — which deletes the private voicebanks and drafts, so export important projects beforehand.
+
+## Where did my draft go?
+
+There is exactly one draft, in the private directory, and a new conversation overwrites it. For anything lasting, export
+`.vvmproj` (singing) or `.vvproj` (talking).
+
+## Reporting a problem
+
+Open an issue at <https://github.com/styisme/VoicevoxAndroid/issues> with phone model, Android version, app version,
+reproduction steps and the diagnostics log. A `.vvmproj` or sample project helps (redact what you must).

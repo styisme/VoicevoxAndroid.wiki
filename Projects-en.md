@@ -70,7 +70,7 @@ Plain JSON text, commit-able and hand-editable:
 {
   "format": "voicevox-mobile-project",
   "version": 1,
-  "generator": "VOICEVOX Mobile 0.29.0",
+  "generator": "VOICEVOX Mobile 0.42.0",
   "savedAt": "2026-12-06T23:50:00+08:00",
   "title": "夜に駆ける",
   "tempo": 132.0, "tpq": 480, "activeTrack": 0,

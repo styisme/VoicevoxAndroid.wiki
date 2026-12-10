@@ -56,7 +56,8 @@ keyPassword=******
 ./gradlew :app:testDebugUnitTest --offline
 ```
 
-当前 70 例：格式往返、延音合并、分段时间轴、导出参数、识别层、UST/USTX 解析等。
+当前 149 例：格式往返、延音合并、分段时间轴、导出参数、识别层、UST/USTX 解析、
+初次设置页序与条款门禁、导览落点、设置导入导出、角色译名、中文读音与四声模板等。
 
 > 一个坑：单元测试里 `jp.hiroshiba.voicevoxcore.Note` 是 native 类，构造会 `UnsatisfiedLinkError`；
 > 所以涉及引擎对象的测试只能到「数据层」为止。

@@ -15,7 +15,7 @@ and replayed on its own. Editing one sentence doesn't re-render the whole paragr
 
 ## 2. Send a sentence
 
-1. Type (kana or kanji both fine).
+1. Type. Japanese goes through as kana/kanji; pure Chinese is first mapped to Mandarin-approximate katakana (on by default) — see [Chinese reading](Chinese-en).
 2. Press "Send". The card appears as `Waiting`, becomes `Synthesising…`, then `Speaking…`.
 3. "Stop" halts playback; the sentence being synthesised is allowed to finish, the rest of the queue is dropped.
 

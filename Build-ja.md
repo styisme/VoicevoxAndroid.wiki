@@ -18,7 +18,7 @@ export JAVA_HOME=/path/to/jdk-17
 export PATH="$JAVA_HOME/bin:$PATH"
 echo "sdk.dir=/path/to/android-sdk" > local.properties
 
-./gradlew --offline testDebugUnitTest    # 全テスト(0.29.0 で 70 件)
+./gradlew --offline testDebugUnitTest    # 全テスト(0.42.0 で 149 件)
 ./gradlew --offline compileDebugKotlin   # コンパイルのみ
 ./gradlew --offline assembleRelease      # APK
 ```
