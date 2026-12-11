@@ -1,13 +1,13 @@
 # VOICEVOX Mobile — user manual
 
-[![version](https://img.shields.io/badge/version-0.42.1-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
+[![version](https://img.shields.io/badge/version-0.45.0-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/styisme/VoicevoxAndroid/blob/main/LICENSE)
 
 **VOICEVOX's offline speech synthesis, on Android**: talking (one card per sentence), singing (piano roll), and a
 system TTS engine other apps can call. Engine, voicebanks and dictionary all ship in the APK — it works offline and
 never uploads your text.
 
-🌐 [中文](Home) · **English** · [日本語](Home-ja)
+🌐 [中文](Home) · [繁體中文](Home-zh-TW) · **English** · [日本語](Home-ja) · [한국어](Home-ko)
 
 ---
 
@@ -67,7 +67,7 @@ For songs: [Singing](Sing-en) → menu "Load sample", then draw your own in the 
 
 ## Version and requirements
 
-- Current version **0.42.1** (`versionCode 60`)
+- Current version **0.45.0** (`versionCode 64`)
 - Requires **Android 8.0 (API 26)** or newer; the main package targets arm64, and an x86_64 package exists for emulators
 - Download is 226.6 MB (talk `0.vvm` ≈ 57 MB + singing `s0.vvm` ≈ 125 MB + dictionary). After first launch the private
   directory takes roughly another 230 MB

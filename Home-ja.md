@@ -1,13 +1,13 @@
 # VOICEVOX Mobile 使用マニュアル
 
-[![version](https://img.shields.io/badge/version-0.42.1-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
+[![version](https://img.shields.io/badge/version-0.45.0-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/styisme/VoicevoxAndroid/blob/main/LICENSE)
 
 **VOICEVOX のオフライン音声合成を Android へ**: 読み上げ(1 文 1 カード)、歌唱(ピアノロール)、
 そして他のアプリから呼び出せるシステム読み上げエンジン。エンジン・声庫・辞書はすべて本体内にあり、
 オフラインで動き、テキストは一切送信しません。
 
-🌐 [中文](Home) · [English](Home-en) · **日本語**
+🌐 [中文](Home) · [繁體中文](Home-zh-TW) · [English](Home-en) · **日本語** · [한국어](Home-ko)
 
 ---
 
@@ -66,7 +66,7 @@
 
 ## バージョンと要件
 
-- 現行 **0.42.1**(`versionCode 60`)
+- 現行 **0.45.0**(`versionCode 64`)
 - 要件 **Android 8.0(API 26)以上**。主パッケージは arm64、エミュレータ向けに x86_64 も配布
 - ダウンロード 226.6 MB(読み上げ `0.vvm` 約 57 MB + 歌唱 `s0.vvm` 約 125 MB + 辞書)。
   初回展開後のプライベート領域はさらに約 230 MB

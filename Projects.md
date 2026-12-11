@@ -5,11 +5,13 @@
 | | `.ustx` | `.vvproj` | `.vvmproj`（本 App 自创） |
 |---|---|---|---|
 | 归属 | OpenUtau / UTAU 系 | VOICEVOX 编辑器 | 本 App |
-| 内容 | 歌唱轨（音符/歌词/调音/多轨） | 说话（`talk`）或唱歌（`song`） | 全部：多轨、音频轨、调音、**力度**、**颤音**、绑定 |
+| 内容 | 歌唱轨（音符/歌词/调音/多轨） | 说话（`talk`）或唱歌（`song`），逐 mora 明细 | 全部：多轨、音频轨、调音、**力度**、**颤音**、**音素倍率**、绑定 |
 | 力度曲线 | ❌ | ❌ | ✅ |
 | 颤音（深度/速率/延迟） | ⚠️ 语义不同 | ❌ | ✅ |
 | 音频轨 | ❌ | ❌ | ✅（只存元数据） |
 | 能给别人用 | ✅ OpenUtau | ✅ VOICEVOX 编辑器 | ❌ 只有本 App 能开 |
+
+`.vvproj` 从 0.45.0 起导入时会保留每条 query 的 mora、声调核、停顿与疑问标记，导出也写同一套结构，往返不丢细节。
 
 结论：**干活存 `.vvmproj`，交付存 `.ustx` / `.vvproj`**，导出时如果表情会丢，App 会提醒。
 
@@ -66,7 +68,7 @@ VOICEVOX 编辑器**同一个扩展名装两种工程**，差别只是顶层有 
 {
   "format": "voicevox-mobile-project",
   "version": 1,
-  "generator": "VOICEVOX Mobile 0.42.0",
+  "generator": "VOICEVOX Mobile 0.45.0",
   "savedAt": "2026-12-06T23:50:00+08:00",
   "title": "夜に駆ける",
   "tempo": 132.0, "tpq": 480, "activeTrack": 0,

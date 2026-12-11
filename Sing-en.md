@@ -80,3 +80,16 @@ Rendered windows are cached (same notes/pitch/volume → read from disk), so the
 5. "One syllable held two and a half beats": stretch the note, or add a note with lyric `＋`
    (see [Expression](Expression-en)).
 6. Export MP3, or save `.vvmproj` first.
+
+## Per-phoneme lengths (0.45.0)
+
+Select a note and choose "Phoneme lengths" from the menu.
+
+| Parameter | Range | Effect |
+|---|---|---|
+| Consonant scale | 0.2–4.0 | Stretches the k / s / t onset, making articulation heavier or crisper |
+| Vowel scale | 0.2–4.0 | Stretches the voiced part itself; this is not the same as dragging the note's right edge |
+
+"Reset to 1.0" returns both scales to the engine default. Scales live on the note and survive in both `.vvmproj` and `.vvproj`.
+They are applied after the frame query is created and before pitch edits are written, so tuning points stay on the right frames.
+Limitation: the scale only reaches a phoneme if core fills `FramePhoneme.noteId` from the score; when it does not, synthesis still runs but the scale has no effect. Only the arithmetic is covered by unit tests so far.

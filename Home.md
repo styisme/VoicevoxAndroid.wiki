@@ -1,6 +1,6 @@
 # VOICEVOX Mobile 使用手册
 
-[![version](https://img.shields.io/badge/version-0.42.1-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
+[![version](https://img.shields.io/badge/version-0.45.0-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/styisme/VoicevoxAndroid/blob/main/LICENSE)
 
 **把 VOICEVOX 的离线语音合成搬到安卓上**：说话（一句一张卡的朗读）、唱歌（钢琴帘排版），
@@ -28,6 +28,7 @@
 | 能力 | 说明 | 入口 |
 |---|---|---|
 | **说话** | 输入文本按句拆成卡片，逐句合成朗读；可重播、改字、逐音节编辑、批量改参数 | 说话页 |
+| **语调编辑** | 卡片头像长按进入：句子切分 / 合并、声调核前后移动、每个音节的辅音·元音·停顿长度 | 说话页 → 语调编辑 |
 | **唱歌** | 钢琴帘画音符、假名歌词，多轨 + 音频轨，延音、颤音、力度、调音 | 唱歌页 |
 | **读中文** | 普通话文本先转片假名再交给日语音库；可再打开「中文语调（实验）」把四声写进音高 | 设置 → 中文读音 |
 | **当系统朗读引擎** | 别的应用调 `TextToSpeech` 时用这里的音色读；每个音色都有日/中/英三条 voice | 设置 → 系统朗读 |
@@ -47,15 +48,15 @@
 |---|---|
 | [安装与首次启动](Install) | 选哪个 APK、九页初次设置走什么、装完怎么确认 |
 | [操作指南（应用内）](Guide) | 六页 21 步的实屏导览：压暗整屏、只留该点的那一处 |
-| [说话页](Talk) | 断句、卡片、逐句朗读、自动追踪、单句合成、导出 |
-| [唱歌页](Sing) | 从零画一段旋律到唱出来，导入 UST/USTX/VVPROJ |
+| [说话页](Talk) | 断句、卡片、逐句朗读、自动追踪、单句合成、导出、语调编辑 |
+| [唱歌页](Sing) | 从零画一段旋律到唱出来，导入 UST/USTX/VVPROJ，逐音素长度 |
 | [钢琴帘](Piano-Roll) | 工具、手势、多选、复制粘贴移调、吸附、撤销、循环 |
 | [表情：颤音与力度](Expression) | 调音铅笔、力度曲线、颤音三参数、`＋` 延音的规则与坑 |
 | [导出音频](Export) | WAV / MP3 参数、分段渲染、取消、失败怎么排查 |
 | [工程与格式](Projects) | 四种格式谁存什么、自动识别、绑定与「同步到」 |
 | [声库管理](Voicebanks) | 内置 / 按需下载 / 从 GitHub 装 / 本地导入 |
 | [中文读音（ZH→JA）](Chinese) | 汉字的假名近似、四声语调实验开关、强度滑块、局限 |
-| [设置](Settings) | 十张卡：外观、加速、中文读音、更新、缓存、API、指南、导入导出… |
+| [设置](Settings) | 十张卡：外观、加速、中文读音、更新、缓存、API、指南、导入导出…，五种界面语言 |
 | [本地 API](Local-API) | 把声库借给别的软件：官方 ENGINE API 与 UtauTTS 协议 |
 | [常见问题](FAQ) | 没声音、闪退、导出中断、中文能唱吗…… |
 | [从源码构建](Build) | JDK 17 + SDK 34，命令行与 CI |
@@ -65,7 +66,7 @@
 
 ## 版本与要求
 
-- 当前版本 **0.42.1**（`versionCode 60`）
+- 当前版本 **0.45.0**（`versionCode 64`）
 - 系统要求 **Android 8.0（API 26）及以上**；主包面向 arm64，另有 x86_64 包给模拟器
 - 安装包 226.6 MB（说话 `0.vvm` 约 57 MB + 歌唱 `s0.vvm` 约 125 MB + 词典都打在包里），
   首次启动展开后私有目录再占约 230 MB

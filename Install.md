@@ -4,19 +4,19 @@
 
 每个版本两个 APK，按 CPU 架构二选一：
 
-| 文件 | 给谁用 | 大小（0.42.1） |
+| 文件 | 给谁用 | 大小 |
 |---|---|---|
-| `VoicevoxAndroid-<版本>-arm64-v8a-release.apk` | **绝大多数手机**（骁龙/天玑/麒麟近代机型都是 arm64） | 226.6 MB |
-| `VoicevoxAndroid-<版本>-x86_64-release.apk` | 安卓模拟器（x86_64 镜像）、部分 Chromebook | 227.1 MB |
+| `VoicevoxAndroid-<版本>-arm64-v8a-release.apk` | **绝大多数手机**（骁龙/天玑/麒麟近代机型都是 arm64） | 约 226 MB |
+| `VoicevoxAndroid-<版本>-x86_64-release.apk` | 安卓模拟器（x86_64 镜像）、部分 Chromebook | 约 227 MB |
 
 拿不准就下 `arm64-v8a`。装错了不会毁手机，只是启动时找不到 native 库并明确报错，换一个包覆盖安装即可。
 
 下载页还带 `SHA256SUMS-<版本>.txt`，想核验：
 
 ```bash
-sha256sum -c SHA256SUMS-0.42.1.txt
+sha256sum -c SHA256SUMS-0.45.0.txt
 # Windows PowerShell：
-Get-FileHash .\VoicevoxAndroid-0.42.1-arm64-v8a-release.apk -Algorithm SHA256
+Get-FileHash .\VoicevoxAndroid-0.45.0-arm64-v8a-release.apk -Algorithm SHA256
 ```
 
 ## 二、安装
@@ -42,7 +42,7 @@ Get-FileHash .\VoicevoxAndroid-0.42.1-arm64-v8a-release.apk -Algorithm SHA256
 
 | 页 | 标题 | 你在这里要做的事 |
 |---|---|---|
-| 1 | 欢迎 | 读一段「这是什么」。右上角可切界面语言（跟随系统 / 简体中文 / 日本語 / English） |
+| 1 | 欢迎 | 读一段「这是什么」。右上角可切界面语言（跟随系统 / 简体中文 / 繁體中文 / English / 日本語 / 한국어） |
 | 2 | 条款与许可 | **必须滑到底**，「同意并继续」才亮；不同意只能退出 |
 | 3 | 从旧手机搬设置 | 从文件或剪贴板导入设置。**导入成功直接跳到第 9 页**，中间全不问 |
 | 4 | 深浅色与取色 | 跟随系统 / 浅色 / 深色，动态取色开关 |
@@ -87,7 +87,7 @@ Get-FileHash .\VoicevoxAndroid-0.42.1-arm64-v8a-release.apk -Algorithm SHA256
 
 | 项目 | 大约占用 |
 |---|---|
-| APK 本身 | 226.6 MB |
+| APK 本身 | 约 226 MB |
 | 首次展开后的私有目录 | 约 230 MB |
 | 每装一个声库 | 20–80 MB |
 | 合成缓存 | 随使用增长，设置里可清 |
