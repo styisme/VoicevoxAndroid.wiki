@@ -14,8 +14,9 @@ immediately, nothing needs a restart.
 
 ## 1. Appearance and language
 
-- **Language**: system / 简体中文 / 日本語 / English. Switching rebuilds the UI — **drafts and projects survive** — and
-  character and style names switch with it.
+- **Language**: system / 简体中文 / 繁體中文 / 日本語 / 한국어 / English (five since 0.45.0; the Settings menu listed them all from 0.45.1).
+  Switching rebuilds the UI — **drafts and projects survive** — and character and style names switch with it; Traditional Chinese
+  reuses the Simplified translations with character conversion, Korean uses the English character names.
 - **Theme**: system (default) / light / dark. Status and navigation bars flip too, so no "dark page, light status bar" seam.
 - **Dynamic colour**: re-colours the app from the wallpaper, **off by default**, Android 12 (API 31)+ only; on older
   versions the switch is disabled with the reason shown. It rebuilds the UI once, because the theme overlay must be re-applied.
