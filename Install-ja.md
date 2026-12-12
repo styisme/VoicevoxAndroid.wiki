@@ -4,10 +4,10 @@
 
 各バージョンは 2 つの APK を配布します。CPU アーキテクチャで選びます。
 
-| ファイル | 対象 | サイズ(0.42.1) |
+| ファイル | 対象 | サイズ(0.45.1) |
 |---|---|---|
-| `VoicevoxAndroid-<ver>-arm64-v8a-release.apk` | **ほとんどの端末**(近年の Snapdragon / Dimensity / Kirin) | 226.6 MB |
-| `VoicevoxAndroid-<ver>-x86_64-release.apk` | Android エミュレータ(x86_64 イメージ)、一部の Chromebook | 227.1 MB |
+| `VoicevoxAndroid-<ver>-arm64-v8a-release.apk` | **ほとんどの端末**(近年の Snapdragon / Dimensity / Kirin) | 226.7 MB |
+| `VoicevoxAndroid-<ver>-x86_64-release.apk` | Android エミュレータ(x86_64 イメージ)、一部の Chromebook | 227.3 MB |
 
 迷ったら `arm64-v8a`。間違えても端末は壊れません。native ライブラリが見つからず明確にエラーを出し、
 もう片方を上書きインストールすれば済みます。
@@ -15,9 +15,9 @@
 リリースには `SHA256SUMS-<ver>.txt` も付きます。
 
 ```bash
-sha256sum -c SHA256SUMS-0.42.1.txt
+sha256sum -c SHA256SUMS-0.45.1.txt
 # Windows PowerShell:
-Get-FileHash .\VoicevoxAndroid-0.42.1-arm64-v8a-release.apk -Algorithm SHA256
+Get-FileHash .\VoicevoxAndroid-0.45.1-arm64-v8a-release.apk -Algorithm SHA256
 ```
 
 ## 2. インストール
@@ -87,7 +87,7 @@ Get-FileHash .\VoicevoxAndroid-0.42.1-arm64-v8a-release.apk -Algorithm SHA256
 
 | 項目 | 目安 |
 |---|---|
-| APK 本体 | 226.6 MB |
+| APK 本体 | 226.7 MB |
 | 初回展開後のプライベート領域 | 約 230 MB |
 | 追加の声庫 1 つ | 20〜80 MB |
 | 合成キャッシュ | 使用に応じて増加、設定から削除可 |

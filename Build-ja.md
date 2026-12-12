@@ -18,7 +18,7 @@ export JAVA_HOME=/path/to/jdk-17
 export PATH="$JAVA_HOME/bin:$PATH"
 echo "sdk.dir=/path/to/android-sdk" > local.properties
 
-./gradlew --offline testDebugUnitTest    # 全テスト(0.42.0 で 149 件)
+./gradlew --offline testDebugUnitTest    # 全テスト(0.45.1 で 205 件)
 ./gradlew --offline compileDebugKotlin   # コンパイルのみ
 ./gradlew --offline assembleRelease      # APK
 ```
@@ -43,8 +43,9 @@ keyPassword=...
 
 ## 4. テストが見ているもの
 
-70 件:プロジェクトのシリアライズ(トークと歌唱の往復)、形式判別(YAML / INI / JSON、`.vvproj` の
-トーク vs 歌唱)、延音の結合、書き出しのフレーム計算。公開前に流してください。
+205 件:プロジェクトのシリアライズ(トークと歌唱の往復)、形式判別(YAML / INI / JSON、`.vvproj` の
+トーク vs 歌唱)、延音の結合、書き出しのフレーム計算、韻律モデル(13 件)、歌唱の音素倍率(8 件)、
+言語メニュー(4 件)。公開前に流してください。
 「形式を壊した」類のミスの大半はここで止まります。
 
 ## 5. つまずきやすい 2 点

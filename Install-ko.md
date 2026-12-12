@@ -15,9 +15,9 @@
 함께 제공되는 `SHA256SUMS-<버전>.txt`로 검증할 수 있습니다.
 
 ```bash
-sha256sum -c SHA256SUMS-0.45.0.txt
+sha256sum -c SHA256SUMS-0.45.1.txt
 # Windows PowerShell:
-Get-FileHash .\VoicevoxAndroid-0.45.0-arm64-v8a-release.apk -Algorithm SHA256
+Get-FileHash .\VoicevoxAndroid-0.45.1-arm64-v8a-release.apk -Algorithm SHA256
 ```
 
 ## 2. 설치

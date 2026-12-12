@@ -4,10 +4,10 @@
 
 Each release ships two APKs; pick by CPU architecture:
 
-| File | Who it is for | Size (0.42.1) |
+| File | Who it is for | Size (0.45.1) |
 |---|---|---|
-| `VoicevoxAndroid-<version>-arm64-v8a-release.apk` | **Nearly every phone** (recent Snapdragon / Dimensity / Kirin) | 226.6 MB |
-| `VoicevoxAndroid-<version>-x86_64-release.apk` | Android emulators (x86_64 images), some Chromebooks | 227.1 MB |
+| `VoicevoxAndroid-<version>-arm64-v8a-release.apk` | **Nearly every phone** (recent Snapdragon / Dimensity / Kirin) | 226.7 MB |
+| `VoicevoxAndroid-<version>-x86_64-release.apk` | Android emulators (x86_64 images), some Chromebooks | 227.3 MB |
 
 If unsure, take `arm64-v8a`. A wrong pick cannot hurt the phone: the app fails to find its native libraries and says so,
 and you just install the other package over it.
@@ -15,9 +15,9 @@ and you just install the other package over it.
 The release also carries `SHA256SUMS-<version>.txt`:
 
 ```bash
-sha256sum -c SHA256SUMS-0.42.1.txt
+sha256sum -c SHA256SUMS-0.45.1.txt
 # Windows PowerShell:
-Get-FileHash .\VoicevoxAndroid-0.42.1-arm64-v8a-release.apk -Algorithm SHA256
+Get-FileHash .\VoicevoxAndroid-0.45.1-arm64-v8a-release.apk -Algorithm SHA256
 ```
 
 ## 2. Installing
@@ -92,7 +92,7 @@ Chinese: type `今天天气很好`, then enable "Chinese tones (experimental)" i
 
 | Item | Approximate size |
 |---|---|
-| The APK | 226.6 MB |
+| The APK | 226.7 MB |
 | Private directory after unpacking | ~230 MB |
 | Each extra voicebank | 20–80 MB |
 | Synthesis cache | grows with use, clearable in Settings |
