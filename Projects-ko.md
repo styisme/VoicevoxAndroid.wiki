@@ -60,7 +60,7 @@ git에 넣고 손으로 고칠 수 있는 JSON 텍스트입니다.
 {
   "format": "voicevox-mobile-project",
   "version": 1,
-  "generator": "VOICEVOX Mobile 0.46.0",
+  "generator": "VOICEVOX Mobile 0.47.0",
   "tempo": 132.0, "tpq": 480, "activeTrack": 0,
   "tracks": [
     { "name": "ミク", "kind": "sing", "singer": 6000,

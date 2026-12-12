@@ -4,7 +4,7 @@
 
 Each release ships two APKs; pick by CPU architecture:
 
-| File | Who it is for | Size (0.46.0) |
+| File | Who it is for | Size (0.47.0) |
 |---|---|---|
 | `VoicevoxAndroid-<version>-arm64-v8a-release.apk` | **Nearly every phone** (recent Snapdragon / Dimensity / Kirin) | 226.7 MB |
 | `VoicevoxAndroid-<version>-x86_64-release.apk` | Android emulators (x86_64 images), some Chromebooks | 227.3 MB |
@@ -15,9 +15,9 @@ and you just install the other package over it.
 The release also carries `SHA256SUMS-<version>.txt`:
 
 ```bash
-sha256sum -c SHA256SUMS-0.46.0.txt
+sha256sum -c SHA256SUMS-0.47.0.txt
 # Windows PowerShell:
-Get-FileHash .\VoicevoxAndroid-0.46.0-arm64-v8a-release.apk -Algorithm SHA256
+Get-FileHash .\VoicevoxAndroid-0.47.0-arm64-v8a-release.apk -Algorithm SHA256
 ```
 
 ## 2. Installing

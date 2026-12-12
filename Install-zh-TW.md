@@ -14,9 +14,9 @@
 下載頁還帶 `SHA256SUMS-<版本>.txt`，想核驗：
 
 ```bash
-sha256sum -c SHA256SUMS-0.46.0.txt
+sha256sum -c SHA256SUMS-0.47.0.txt
 # Windows PowerShell：
-Get-FileHash .\VoicevoxAndroid-0.46.0-arm64-v8a-release.apk -Algorithm SHA256
+Get-FileHash .\VoicevoxAndroid-0.47.0-arm64-v8a-release.apk -Algorithm SHA256
 ```
 
 ## 二、安裝

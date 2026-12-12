@@ -18,7 +18,7 @@ export JAVA_HOME=/path/to/jdk-17
 export PATH="$JAVA_HOME/bin:$PATH"
 echo "sdk.dir=/path/to/android-sdk" > local.properties
 
-./gradlew --offline testDebugUnitTest    # all tests (205 at 0.46.0)
+./gradlew --offline testDebugUnitTest    # all tests (212 at 0.47.0)
 ./gradlew --offline compileDebugKotlin   # compile only
 ./gradlew --offline assembleRelease      # the APK
 ```
@@ -43,7 +43,7 @@ Keep it out of version control (`keystore.properties`, `*.jks` in `.gitignore`).
 
 ## 4. What the tests cover
 
-210 cases: project serialisation (talk and song, full round-trip), format detection (YAML / INI / JSON, `.vvproj`
+212 cases: project serialisation (talk and song, full round-trip), format detection (YAML / INI / JSON, `.vvproj`
 talk vs song), hold merging, the exporter's frame arithmetic, the prosody model (13), singing phoneme scales (8),
 and the language menu (4). Run the tests before publishing: they catch
 most "I broke the format" mistakes.
