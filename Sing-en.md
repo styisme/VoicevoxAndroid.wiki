@@ -49,9 +49,13 @@ Every import fills in a default singer when the score has none — otherwise the
 
 ## 5. Tracks and audio tracks
 
+- **Track lanes (0.46.0)**: one row per track above the roll, on a shared timeline — singing tracks draw note
+  bars, audio tracks draw a waveform block. Tap a row to make it active, long-press to open that track's
+  settings; up to 4 rows are shown, more tracks are reached from the top track bar.
 - **Add track** with "+" in the track bar. Each track has its own singer, notes, pitch, volume.
 - **Audio track**: menu "Import audio track…", pick an audio file; it is decoded to a 24 kHz mono cache and
-  drawn as a waveform along the roll. Handy for a backing track or a reference vocal.
+  placed in **its own waveform lane**. Drag the block sideways to set its start; playback and export mix from
+  that start (windows crossing it are padded with silence). Handy for a backing track or a reference vocal.
 - **Mix**: per-track `Gain (dB, 0 = as-is)`, `Pan (-100 left .. 100 right)`, `Mute`, `Solo`. If any track is
   soloed, only soloed tracks sound.
 

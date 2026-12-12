@@ -1,6 +1,6 @@
 # VOICEVOX Mobile 사용 안내서
 
-[![version](https://img.shields.io/badge/version-0.45.1-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
+[![version](https://img.shields.io/badge/version-0.46.0-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/styisme/VoicevoxAndroid/blob/main/LICENSE)
 
 **VOICEVOX의 오프라인 음성 합성을 Android로 옮긴 앱**입니다. 읽기(문장 하나에 카드 하나), 노래(피아노 롤 편집),
@@ -65,7 +65,7 @@
 
 ## 버전과 요구 사항
 
-- 현재 버전 **0.45.1**(`versionCode 65`)
+- 현재 버전 **0.46.0**(`versionCode 66`)
 - **Android 8.0(API 26) 이상**, 주 패키지는 arm64, 에뮬레이터용 x86_64 패키지 별도
 - 설치 패키지 약 226 MB(읽기 `0.vvm` 약 57 MB + 노래 `s0.vvm` 약 125 MB + 사전 포함), 첫 실행 후 전용 디렉터리 약 230 MB 추가
 - 서명 고정(`CN=styisme`)으로 이후 버전은 **바로 덮어 설치**할 수 있고 초안과 프로젝트가 남습니다

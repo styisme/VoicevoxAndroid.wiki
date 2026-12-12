@@ -68,7 +68,7 @@ VOICEVOX 编辑器**同一个扩展名装两种工程**，差别只是顶层有 
 {
   "format": "voicevox-mobile-project",
   "version": 1,
-  "generator": "VOICEVOX Mobile 0.45.1",
+  "generator": "VOICEVOX Mobile 0.46.0",
   "savedAt": "2026-12-06T23:50:00+08:00",
   "title": "夜に駆ける",
   "tempo": 132.0, "tpq": 480, "activeTrack": 0,

@@ -4,7 +4,7 @@
 
 各バージョンは 2 つの APK を配布します。CPU アーキテクチャで選びます。
 
-| ファイル | 対象 | サイズ(0.45.1) |
+| ファイル | 対象 | サイズ(0.46.0) |
 |---|---|---|
 | `VoicevoxAndroid-<ver>-arm64-v8a-release.apk` | **ほとんどの端末**(近年の Snapdragon / Dimensity / Kirin) | 226.7 MB |
 | `VoicevoxAndroid-<ver>-x86_64-release.apk` | Android エミュレータ(x86_64 イメージ)、一部の Chromebook | 227.3 MB |
@@ -15,9 +15,9 @@
 リリースには `SHA256SUMS-<ver>.txt` も付きます。
 
 ```bash
-sha256sum -c SHA256SUMS-0.45.1.txt
+sha256sum -c SHA256SUMS-0.46.0.txt
 # Windows PowerShell:
-Get-FileHash .\VoicevoxAndroid-0.45.1-arm64-v8a-release.apk -Algorithm SHA256
+Get-FileHash .\VoicevoxAndroid-0.46.0-arm64-v8a-release.apk -Algorithm SHA256
 ```
 
 ## 2. インストール
