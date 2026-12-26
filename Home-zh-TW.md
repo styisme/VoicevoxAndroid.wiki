@@ -1,6 +1,6 @@
 # VOICEVOX Mobile 使用手冊
 
-[![version](https://img.shields.io/badge/version-0.47.0-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
+[![version](https://img.shields.io/badge/version-0.48.0-green.svg)](https://github.com/styisme/VoicevoxAndroid/releases)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/styisme/VoicevoxAndroid/blob/main/LICENSE)
 
 **把 VOICEVOX 的離線語音合成搬到安卓上**：說話（一句一張卡的朗讀）、唱歌（鋼琴簾排版），
@@ -66,7 +66,7 @@
 
 ## 版本與要求
 
-- 當前版本 **0.47.0**（`versionCode 67`）
+- 當前版本 **0.48.0**（`versionCode 79`）
 - 系統要求 **Android 8.0（API 26）及以上**；主包面向 arm64，另有 x86_64 包給模擬器
 - 安裝包 226.6 MB（說話 `0.vvm` 約 57 MB + 歌唱 `s0.vvm` 約 125 MB + 詞典都打在包裡），
   首次啟動展開後私有目錄再佔約 230 MB
